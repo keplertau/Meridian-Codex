@@ -93,7 +93,7 @@ Operational files, writing rules, brand assets, site code, private drafts, workf
 
 ## Related Project
 
-The [Meridian AI Standard](https://meridianstandard.ai) applies the Codex to AI development and deployment. Its constitutional commitments, implementation files, AI Model Assessment and cases live in [keplertau/Meridian-AI-Standard](https://github.com/keplertau/Meridian-AI-Standard), with their own publication record and authority to enact changes.
+The [Meridian AI Standard](https://meridianstandard.ai) applies the Codex to AI development and deployment. Its constitution, Meridian Range Diagnostic Blueprint, Compact and Judgment files, cases and historical assessment records live in [keplertau/Meridian-AI-Standard](https://github.com/keplertau/Meridian-AI-Standard), with their own publication record and authority to enact changes.
 
 ## Versioning
 
