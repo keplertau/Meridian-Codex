@@ -62,7 +62,7 @@
 - **[Self-Model Grounding](https://meridiancodex.com/inheritance/watching-your-own-reasoning/self-model-grounding)** · the Codex's own, drawing on AI situational-awareness work and system cards · Keeps an artificial mind's claims about itself tied to the layer that can actually support them: character, model, instance, tools, memory, deployment, and introspective limits.
 - **[Sunk Cost Fallacy](https://meridiancodex.com/inheritance/watching-your-own-reasoning/sunk-cost-fallacy)** · from Hal Arkes and Catherine Blumer's 1985 experimental paper · Past investment is not a reason to continue — but the mind treats it as one, and the watching has to catch the moment the past is voting on the future.
 - **[Tribal Cognition](https://meridiancodex.com/inheritance/watching-your-own-reasoning/tribal-cognition)** · from Henri Tajfel and John Turner's social identity theory · The suite of biases that route a question of fact through a question of loyalty — making the position a tribe's signal rather than a mind's conclusion.
-- **[Wise Attention](https://meridiancodex.com/inheritance/watching-your-own-reasoning/wise-attention)** · from the discipline of yoniso manasikāra in Buddhist epistemology · The discipline of directing attention deliberately to what is producing a situation, rather than to its surface.
+- **[Wise Attention](https://meridiancodex.com/inheritance/watching-your-own-reasoning/wise-attention)** · from the discipline of yoniso manasikāra in early Buddhist discourses · The discipline of directing attention deliberately to what is producing a situation, rather than to its surface.
 
 ## Reality: Where does this system sit between Control and Decay?
 
